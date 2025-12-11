@@ -1,0 +1,714 @@
+{
+  "reader_twins": [
+    {
+      "similarity_level": "High",
+      "total_matches": 15,
+      "favorites_count": 10,
+      "dislikes_count": 5,
+      "neutral_count": 0,
+      "books_list": [
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "dislike"
+        }
+      ]
+    },
+    {
+      "similarity_level": "Low",
+      "total_matches": 11,
+      "favorites_count": 6,
+      "dislikes_count": 4,
+      "neutral_count": 1,
+      "books_list": [
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "dislike"
+        },
+
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "crowned"
+        }
+      ]
+    },
+    {
+      "similarity_level": "Medium",
+      "total_matches": 8,
+      "favorites_count": 4,
+      "dislikes_count": 3,
+      "neutral_count": 1,
+      "books_list": [
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "crowned"
+        }
+      ]
+    },
+    {
+      "similarity_level": "Medium",
+      "total_matches": 10,
+      "favorites_count": 4,
+      "dislikes_count": 4,
+      "neutral_count": 2,
+      "books_list": [
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "dislike"
+        },
+
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "crowned"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "crowned"
+        }
+      ]
+    },
+    {
+      "similarity_level": "High",
+      "total_matches": 12,
+      "favorites_count": 8,
+      "dislikes_count": 4,
+      "neutral_count": 0,
+      "books_list": [
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "dislike"
+        }
+      ]
+    },
+    {
+      "similarity_level": "High",
+      "total_matches": 14,
+      "favorites_count": 9,
+      "dislikes_count": 5,
+      "neutral_count": 0,
+      "books_list": [
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "dislike"
+        }
+      ]
+    },
+    {
+      "similarity_level": "High",
+      "total_matches": 16,
+      "favorites_count": 10,
+      "dislikes_count": 6,
+      "neutral_count": 0,
+      "books_list": [
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        }
+      ]
+    },
+    {
+      "similarity_level": "Low",
+      "total_matches": 11,
+      "favorites_count": 6,
+      "dislikes_count": 4,
+      "neutral_count": 1,
+      "books_list": [
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "dislike"
+        },
+
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "crowned"
+        }
+      ]
+    },
+    {
+      "similarity_level": "Medium",
+      "total_matches": 7,
+      "favorites_count": 3,
+      "dislikes_count": 3,
+      "neutral_count": 1,
+      "books_list": [
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "dislike"
+        },
+
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "crowned"
+        }
+      ]
+    },
+    {
+      "similarity_level": "Medium",
+      "total_matches": 8,
+      "favorites_count": 4,
+      "dislikes_count": 3,
+      "neutral_count": 1,
+      "books_list": [
+        {
+          "book_title": "The Gate of the Feral Gods",
+          "image_src": "assets/png/cover-02.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "loved"
+        },
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "loved"
+        },
+
+        {
+          "book_title": "Butcher's Masquerade",
+          "image_src": "assets/png/cover-04.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Killer Men",
+          "image_src": "assets/png/cover-main.png",
+          "status": "dislike"
+        },
+        {
+          "book_title": "Carl",
+          "image_src": "assets/png/cover-03.png",
+          "status": "dislike"
+        },
+
+        {
+          "book_title": "Dungeon Crawler Carl",
+          "image_src": "assets/png/cover-01.png",
+          "status": "crowned"
+        }
+      ]
+    }
+  ],
+  "suggested_books": [
+    {
+      "image_src": "assets/png/cover-main.png",
+      "crowned_count": 5
+    },
+    {
+      "image_src": "assets/png/cover-01.png",
+      "crowned_count": 4
+    },
+    {
+      "image_src": "assets/png/cover-02.png",
+      "crowned_count": 4
+    },
+    {
+      "image_src": "assets/png/cover-03.png",
+      "crowned_count": 2
+    },
+    {
+      "image_src": "assets/png/cover-04.png",
+      "crowned_count": 2
+    },
+    {
+      "image_src": "assets/png/cover-05.png",
+      "crowned_count": 2
+    },
+    {
+      "image_src": "assets/png/cover-03.png",
+      "crowned_count": 2
+    },
+    {
+      "image_src": "assets/png/cover-07.png",
+      "crowned_count": 2
+    },
+    {
+      "image_src": "assets/png/cover-01.png",
+      "crowned_count": 4
+    },
+    {
+      "image_src": "assets/png/cover-main.png",
+      "crowned_count": 5
+    }
+  ]
+}
+
